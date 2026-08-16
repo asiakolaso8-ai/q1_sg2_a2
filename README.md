@@ -21,7 +21,6 @@ PseudoCode 1 is faster because it only checks the list one time. PseudoCode 2 ha
 **Which algorithm is easier to understand at first glance? What makes it clearer?**
 PseudoCode 1 is easier to understand at first glance because it uses meaningful variable names and has simple logic. It also has fewer lines of code, making it clearer and easier to follow.
    
---YES
 **Checklist:**
 * **PseudoCode 1:**
   - Are variable names meaningful (e.g., max vs. bigger)? **YES**
@@ -36,7 +35,6 @@ PseudoCode 1 is easier to understand at first glance because it uses meaningful 
 **If you had to add a new feature (like finding both max and min), which algorithm would be easier to update? Why?**
 PseudoCode 1 would be easier to update because its structure is straightforward. If we wanted to ass a new feature, such as finding both the maximum and minimum numbers, it would be easier to make changes without causing error.
    
---YES
 **Checklist:**
 * **PseudoCode 1:**
   - Is the structure straightforward? **YES**
@@ -51,7 +49,7 @@ PseudoCode 1 would be easier to update because its structure is straightforward.
 **Which algorithm is easier to test with different inputs? Why?**
    
 PseudoCode 1 is easier to test with different inputs because it has simpler logic and fewer conditions to check. It is easy to test with small or large lists, and the output is predictable and clear.
---YES
+
 **Checklist:**
 * **PseudoCode 1:**
   - Can you test with small lists easily? **YES**
@@ -66,7 +64,7 @@ PseudoCode 1 is easier to test with different inputs because it has simpler logi
 **Imagine the input list comes from a user. What should the algorithm check to avoid errors or misuse?**
 The algorithm should check if the list is empty and make sure that all inputs are valid numbers. It should also handle unusual or individual inputs properly to prevent errors or crashes.
    
---- YES
+
 **Checklist:**
 * **PseudoCode 1:**
   - Does the algorithm check if the list is empty? **NO**
