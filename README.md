@@ -9,13 +9,13 @@ The problem: Finding the highest (Maximum) number from a list.
 PseudoCode 1 is faster because it only checks the list one time. PseudoCode 2 has a loop inside another loop, so it repeats a lot of extra work and gets really slow when the list consists of unnecessary.
 **Checklist:**
 * **PseudoCode 1:**
- - Does the algorithm use one loop or two nested loops?: **YES**
- - Does the algorithm repeat work unnecessarily: **NO**
- - Finishes in fewer steps: **YES**
+  - Does the algorithm use one loop or two nested loops?: **YES**
+  - Does the algorithm repeat work unnecessarily: **NO**
+  - Finishes in fewer steps: **YES**
 * **PseudoCode 2:**
   - Does the algorithm use one loop or two nested loops?: **YES** (uses 2 nested loops)
- - Does the algorithm repeat work unnecessarily?: **YES**
- - Finishes in fewer steps: **NO**
+  - Does the algorithm repeat work unnecessarily?: **YES**
+  - Finishes in fewer steps: **NO**
 ---
 ### 2. Readability
 **Which algorithm is easier to understand at first glance? What makes it clearer?**
