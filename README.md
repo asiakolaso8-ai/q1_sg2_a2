@@ -7,6 +7,7 @@ The problem: Finding the highest (Maximum) number from a list.
 ### 1. Efficiency
 **Which algorithm is faster when the list of numbers is very large? Why?**
 PseudoCode 1 is faster because it only checks the list one time. PseudoCode 2 has a loop inside another loop, so it repeats a lot of extra work and gets really slow when the list consists of unnecessary elements.
+
 **Checklist:**
 * **PseudoCode 1:**
   - Does the algorithm use one loop or two nested loops?: **YES**
